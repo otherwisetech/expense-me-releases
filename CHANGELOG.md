@@ -5,6 +5,24 @@ Todas las versiones son para macOS 11 o posterior en Mac con Apple silicon, con 
 [Releases](https://github.com/otherwisetech/expense-me-releases/releases); las versiones anteriores a
 0.3.17 no se publicaron en este repositorio.
 
+## 0.3.20 (2026-12-01)
+
+- **Recibos ahora se puede ordenar, buscar y filtrar.** Ordena por fecha (más recientes o más
+  antiguos primero) o por valor (mayor o menor primero); busca por comercio, archivo, categoría o
+  valor ("45.000", "45000" y "12,50" funcionan); filtra por estado (con su cuenta), por fecha (este
+  mes, últimos 3 meses, este año), por tipo de archivo (PDF, fotos, facturas electrónicas, otros) y
+  por categoría. "X de Y por guardar" y **Limpiar filtros**; ↑/↓ y el recibo que se abre después de
+  Guardar o Descartar siguen la lista tal como la ves.
+- *English:* Recibos can now be sorted by date or amount, searched, and filtered by status, date
+  range, file type and category.
+
+## 0.3.19 (2026-11-30)
+
+- **Un tutorial corto** la primera vez que abres tu libro (se repite desde Ayuda → Ver tutorial).
+- **Añadir es un menú**: recibos, extracto, ingreso fijo o esperado, suscripción.
+- No se publicó en este repositorio; sus cambios vienen en 0.3.20.
+- *English:* a short first-run tutorial and Añadir as a menu (not published here; included in 0.3.20).
+
 ## 0.3.18 (2026-11-27)
 
 - **Ya no te pide la contraseña del Mac.** Después de cada actualización, macOS volvía a pedir la
