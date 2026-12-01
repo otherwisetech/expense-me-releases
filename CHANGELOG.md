@@ -5,6 +5,16 @@ Todas las versiones son para macOS 11 o posterior en Mac con Apple silicon, con 
 [Releases](https://github.com/otherwisetech/expense-me-releases/releases); las versiones anteriores a
 0.3.17 no se publicaron en este repositorio.
 
+## 0.3.21 (2026-12-01)
+
+- **Usa mucha menos memoria al revisar recibos.** Cada recibo que abrías en Recibos (y cada zoom)
+  se quedaba en memoria y en la tarjeta gráfica hasta cerrar la app; ahora solo guarda las páginas
+  que estás viendo y las más recientes. En reposo, después de revisar, pasa de cientos de MB (a
+  veces más de 1 GB) a cerca de 100 MB, y el máximo al revisar fotos grandes baja de más de 3 GB a
+  menos de 1 GB. Al salir de Recibos se libera la memoria de las páginas.
+- *English:* much lower memory use when reviewing receipts: around 100 MB idle after reviewing
+  (was hundreds of MB, sometimes over 1 GB) and under 1 GB at peak (was over 3 GB).
+
 ## 0.3.20 (2026-12-01)
 
 - **Recibos ahora se puede ordenar, buscar y filtrar.** Ordena por fecha (más recientes o más
