@@ -5,6 +5,32 @@ Todas las versiones son para macOS 11 o posterior en Mac con Apple silicon, con 
 [Releases](https://github.com/otherwisetech/expense-me-releases/releases); las versiones anteriores a
 0.3.17 no se publicaron en este repositorio.
 
+## 0.3.23 (2026-12-04)
+
+- **Conectar con mi empresa** (nuevo en Ingresos): si tu empresa lleva sus libros en expense
+  Business, trae tu salario a tu libro y mantenlo al día. Elige el libro de la empresa en este
+  computador (solo se lee, no se cambia nada) o pega el código que tu empresa genera al publicar tu
+  salario en su servidor Otherwise (expense Business 0.9.26 o posterior). Solo llega tu salario y
+  los pagos que la empresa marcó como hechos; nada de tu libro llega a la empresa. Crea un ingreso
+  "Salario" y respeta lo que le pongas; lo que cuenta sigue siendo el depósito en el banco.
+  Línea de comandos: `expense-me link …` y `expense-me salary sync`.
+- *English:* **Conectar con mi empresa** (in Ingresos) brings your own salary from a company that
+  keeps its books in expense Business, from its book on this computer (read only) or from a code
+  for its Otherwise server (expense Business 0.9.26 or later).
+
+## 0.3.22 (2026-12-03)
+
+- **Desde el celular** (nuevo en Día a día): toma la foto del recibo en el celular y llega a tu
+  libro, con la página web o la app de Android. Viene apagado.
+- **La tarjeta con que pagaste.** Al revisar un recibo verás "Lo que dice el recibo" y **Pagado
+  con**: si los últimos 4 dígitos coinciden con una sola de Mis tarjetas, se enlaza sola. En Mis
+  tarjetas, cada tarjeta muestra los recibos pagados con ella.
+- **Inicio: este mes y el anterior**, al mismo día. **Cuentas: Sin recibo**, con **Crear gasto**.
+- Además: una segunda lectura solo con texto (siempre con un modelo local) cuando la primera falla,
+  y una fecha en el futuro se toma como un error de lectura.
+- *English:* receipts from the phone (off by default), the card you paid with on each receipt,
+  this month vs last month to the same day, and a **Sin recibo** filter in Cuentas.
+
 ## 0.3.21 (2026-12-01)
 
 - **Usa mucha menos memoria al revisar recibos.** Cada recibo que abrías en Recibos (y cada zoom)
