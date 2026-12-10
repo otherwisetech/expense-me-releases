@@ -1,22 +1,32 @@
-# Cambios en expense me
+# Cambios en Expense
 
 Todas las versiones son para macOS 11 o posterior en Mac con Apple silicon, con firma *ad hoc*
 (la primera vez: clic derecho → Abrir). Las descargas están en
 [Releases](https://github.com/otherwisetech/expense-me-releases/releases); las versiones anteriores a
 0.3.17 no se publicaron en este repositorio.
 
+## 0.3.24 (2026-12-10)
+
+- **expense me ahora se llama Expense.** La misma app con nombre nuevo: tus libros, ajustes,
+  contraseñas guardadas y enlaces siguen igual. La app ahora es **Expense.app**; la primera vez que
+  la abres mueve la app vieja "expense me" a la Papelera, y los enlaces y lo que sueltas en el Dock
+  se abren en Expense. La app de empresas ahora se llama **Expense Business**.
+- *English:* **expense me is now called Expense.** Same app, same books and settings; the app is
+  now **Expense.app** and moves the old "expense me" app to the Trash the first time it opens. The
+  business app is now **Expense Business**.
+
 ## 0.3.23 (2026-12-04)
 
-- **Conectar con mi empresa** (nuevo en Ingresos): si tu empresa lleva sus libros en expense
+- **Conectar con mi empresa** (nuevo en Ingresos): si tu empresa lleva sus libros en Expense
   Business, trae tu salario a tu libro y mantenlo al día. Elige el libro de la empresa en este
   computador (solo se lee, no se cambia nada) o pega el código que tu empresa genera al publicar tu
-  salario en su servidor Otherwise (expense Business 0.9.26 o posterior). Solo llega tu salario y
+  salario en su servidor Otherwise (Expense Business 0.9.26 o posterior). Solo llega tu salario y
   los pagos que la empresa marcó como hechos; nada de tu libro llega a la empresa. Crea un ingreso
   "Salario" y respeta lo que le pongas; lo que cuenta sigue siendo el depósito en el banco.
   Línea de comandos: `expense-me link …` y `expense-me salary sync`.
 - *English:* **Conectar con mi empresa** (in Ingresos) brings your own salary from a company that
-  keeps its books in expense Business, from its book on this computer (read only) or from a code
-  for its Otherwise server (expense Business 0.9.26 or later).
+  keeps its books in Expense Business, from its book on this computer (read only) or from a code
+  for its Otherwise server (Expense Business 0.9.26 or later).
 
 ## 0.3.22 (2026-12-03)
 
@@ -62,13 +72,13 @@ Todas las versiones son para macOS 11 o posterior en Mac con Apple silicon, con 
 ## 0.3.18 (2026-11-27)
 
 - **Ya no te pide la contraseña del Mac.** Después de cada actualización, macOS volvía a pedir la
-  contraseña de inicio de sesión para dejar que expense me usara el llavero, a veces varias veces.
+  contraseña de inicio de sesión para dejar que Expense usara el llavero, a veces varias veces.
   Ahora las claves que guardas en la app (la del correo y las de tus extractos) quedan en un archivo
-  de expense me en este computador que solo tu usuario puede leer, fuera de tus libros y de OneDrive.
+  de Expense en este computador que solo tu usuario puede leer, fuera de tus libros y de OneDrive.
 - La primera vez que abras esta versión, macOS puede pedir **una última vez** acceso al llavero para
   pasar tus claves guardadas ("Permitir siempre" o "Permitir"). Si eliges "Denegar", no se pierde
   nada: se intenta otra vez al abrir la app.
-- *English:* no more Mac password prompts after updates. Saved passwords now live in an expense me
+- *English:* no more Mac password prompts after updates. Saved passwords now live in an Expense
   file on this computer that only your user can read. macOS may ask one last time for keychain
   access the first time you open this version.
 
@@ -116,7 +126,7 @@ Todas las versiones son para macOS 11 o posterior en Mac con Apple silicon, con 
 
 ## 0.3.12 (2026-11-25)
 
-- expense me aparece en el Calendario de **Otherwise Hub**: renovaciones, pagos de tarjeta y cuotas de
+- Expense aparece en el Calendario de **Otherwise Hub**: renovaciones, pagos de tarjeta y cuotas de
   crédito. Privado por defecto: sin valores, y las tarjetas y cuentas solo con sus últimos 4 dígitos.
 
 ## 0.3.11 (2026-11-24)

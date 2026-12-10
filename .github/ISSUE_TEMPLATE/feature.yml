@@ -1,5 +1,5 @@
 name: Pedir una función / Request a feature
-description: Una idea para que expense me te sirva más. / An idea to make expense me more useful.
+description: Una idea para que Expense te sirva más. / An idea to make Expense more useful.
 labels: ["enhancement"]
 body:
   - type: markdown
@@ -24,7 +24,7 @@ body:
       options:
         - Me ayudaría / Nice to have
         - Lo necesito seguido / I need it often
-        - Sin esto no puedo usar expense me / I can't use expense me without it
+        - Sin esto no puedo usar Expense / I can't use Expense without it
     validations:
       required: true
   - type: checkboxes

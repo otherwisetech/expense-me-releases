@@ -1,15 +1,15 @@
 # Third-party notices
 
-expense me (© Otherwise Technologies LLC, proprietary) includes the open-source components listed
+Expense (© Otherwise Technologies LLC, proprietary) includes the open-source components listed
 below. Each one remains under its own licence; nothing here changes those licences or grants
-rights to expense me itself (see [LICENSE](LICENSE)). Each component's copyright notice and full
+rights to Expense itself (see [LICENSE](LICENSE)). Each component's copyright notice and full
 licence text are in its repository, linked in the table. The standard texts of the MIT and
 Apache-2.0 licences, which cover most components, are reproduced at the end; the texts of the
 other licences are at https://spdx.org/licenses/.
 
-Este archivo lista los componentes de código abierto incluidos en expense me y sus licencias.
+Este archivo lista los componentes de código abierto incluidos en Expense y sus licencias.
 
-List generated from the dependency graph of the expense me 0.3.17 build for macOS (Apple silicon):
+List generated from the dependency graph of the Expense 0.3.17 build for macOS (Apple silicon):
 libraries compiled into the app only (build-time tools and procedural macros are not distributed).
 
 ## Fonts
