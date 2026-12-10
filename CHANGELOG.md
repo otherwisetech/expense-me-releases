@@ -11,9 +11,17 @@ Todas las versiones son para macOS 11 o posterior en Mac con Apple silicon, con 
   contraseñas guardadas y enlaces siguen igual. La app ahora es **Expense.app**; la primera vez que
   la abres mueve la app vieja "expense me" a la Papelera, y los enlaces y lo que sueltas en el Dock
   se abren en Expense. La app de empresas ahora se llama **Expense Business**.
+- **Si también tienes la app de empresas** ("expense"): en macOS "Expense.app" y la vieja
+  "expense.app" son el mismo nombre, así que instalar Expense encima la dañaría. Primero actualiza
+  la app de empresas a **Expense Business 0.9.27** o posterior y después instala Expense, o instala
+  las dos con **Otherwise Hub** 0.8.3 o posterior, que lo hace en ese orden.
 - *English:* **expense me is now called Expense.** Same app, same books and settings; the app is
   now **Expense.app** and moves the old "expense me" app to the Trash the first time it opens. The
   business app is now **Expense Business**.
+- *English:* **If you also have the business app** ("expense"): on macOS "Expense.app" and the
+  old "expense.app" are the same name, so installing Expense over it would damage it. Update the
+  business app to **Expense Business 0.9.27** or later first, then install Expense, or install both
+  through **Otherwise Hub** 0.8.3 or later, which does it in that order.
 
 ## 0.3.23 (2026-12-04)
 
