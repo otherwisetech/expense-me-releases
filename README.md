@@ -1,6 +1,6 @@
 **English** · [Español](README.es.md)
 
-# expense me
+# Expense
 
 **Your personal finances, private and free, on your Mac.** An app by
 [Otherwise Technologies LLC](https://otherwisetech.com).
@@ -8,7 +8,7 @@
 Receipts, accounts and statements, cards, loans, budget, upcoming bills, subscriptions, income and net
 worth in one place, on your computer. No account, no subscription.
 
-> **This repository only holds builds and documentation.** expense me is proprietary, closed-source
+> **This repository only holds builds and documentation.** Expense is proprietary, closed-source
 > software (free to use); its source code is not here. This is where you'll find the downloads, the
 > notes for each version and the place to report problems.
 
@@ -34,13 +34,13 @@ Intel Macs, Windows or Linux yet.
 
 1. Download **[expense-me-macos-arm64.zip](https://github.com/otherwisetech/expense-me-releases/releases/latest/download/expense-me-macos-arm64.zip)**
    (or pick a version under [Releases](https://github.com/otherwisetech/expense-me-releases/releases)).
-2. Open the `.zip` and drag **expense me** into your **Applications** folder.
-3. **The first time**, right-click (or Control-click) **expense me** → **Open** → **Open**.
+2. Open the `.zip` and drag **Expense** into your **Applications** folder. Until 0.3.23 the app was called "expense me": the first time Expense opens, it moves the old "expense me" app to the Trash. Your books and settings stay where they were.
+3. **The first time**, right-click (or Control-click) **Expense** → **Open** → **Open**.
    The app is signed *ad hoc* and isn't notarized by Apple, which is why macOS asks. If macOS only
    offers "Done" or "Move to Trash" (macOS 15 or later), go to **System Settings → Privacy & Security**
    and click **Open Anyway**. After that it opens normally. If you update from 0.3.17 or earlier, macOS may ask one last time
    for keychain access, to move your saved passwords: choose "Always Allow". From 0.3.18 on,
-   expense me keeps them in a file on your computer that only your user can read, and doesn't ask
+   Expense keeps them in a file on your computer that only your user can read, and doesn't ask
    again.
 
 You can also install it and keep it up to date with **Otherwise Hub**, the free installer for
@@ -56,7 +56,7 @@ shasum -a 256 -c expense-me-macos-arm64.zip.sha256
 
 - Your books (receipts, statements, transactions) are stored in a folder on your computer that you
   choose (it can be, for example, a OneDrive folder). There is no Otherwise account or server.
-- expense me doesn't send your data to Otherwise or anyone else. It only goes online when you ask it
+- Expense doesn't send your data to Otherwise or anyone else. It only goes online when you ask it
   to: the mail server you set up to receive receipts, "Get today's rate online" (it sends only the
   currency pair and the date) and, if you use it, the assistant: whatever your AI tool reads goes to
   that tool's provider, unless you use Ollama on your computer.
